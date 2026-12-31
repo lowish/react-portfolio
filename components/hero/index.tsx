@@ -49,8 +49,8 @@ export function Hero() {
 
         </motion.div>
 
-        {/* Keep both actions centered and spaced as a single group at every viewport size. */}
-        <div className="relative z-20 flex w-full flex-col items-center gap-6">
+        {/* Center the primary CTA and align the resume link with the heading. */}
+        <div className="relative z-20 flex w-full flex-col items-center gap-12">
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -71,7 +71,7 @@ export function Hero() {
             href="/resume"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover-effect relative flex w-full max-w-[230px] -translate-x-3 items-center justify-between gap-2 border-b border-border px-1 pb-3 font-mono text-xs tracking-[0.18em] text-foreground transition-colors duration-300 hover:text-[#3b82f6] sm:max-w-[260px] sm:px-2 sm:text-sm"
+            className="hover-effect relative ml-2 flex w-full max-w-[230px] self-start items-center justify-between gap-2 border-b border-border px-1 pb-3 font-mono text-xs tracking-[0.18em] text-foreground transition-colors duration-300 hover:text-[#3b82f6] sm:ml-3 sm:max-w-[260px] sm:px-2 sm:text-sm"
           >
             <p>View Resume</p>
             <ArrowUpRight className="stroke-1" />
