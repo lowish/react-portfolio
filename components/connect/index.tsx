@@ -147,10 +147,14 @@ function MobileConnect() {
         ) : null}
       </AnimatePresence>
 
-      {/* z-30 matches the desktop dock, so the fullscreen nav menu (z-40) covers it */}
+      {/*
+        z-30 matches the desktop dock, so the fullscreen nav menu (z-40) covers it.
+        bottom-8 puts the centre of the 48px trigger 56px off the bottom, which is
+        where the DEVELOPER line in the hero also centres - the two read as one row.
+      */}
       <nav
         aria-label="Contact links"
-        className="pointer-events-none fixed bottom-10 left-4 z-30 flex flex-col items-center gap-2.5"
+        className="pointer-events-none fixed bottom-8 left-4 z-30 flex flex-col items-center gap-2.5"
       >
         <AnimatePresence>
           {isOpen

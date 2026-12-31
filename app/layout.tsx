@@ -72,7 +72,6 @@ const personSchema = {
   alumniOf: {
   "@type": "CollegeOrUniversity",
   name: "Holy Angel University",
-  course: "Bachelor of Science in Web Development",
 },
 knowsAbout: [
     "Next.js",
